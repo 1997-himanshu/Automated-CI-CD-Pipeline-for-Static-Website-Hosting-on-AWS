@@ -1,0 +1,1 @@
+# Automated-CI-CD-Pipeline-for-Static-Website-Hosting-on-AWS
